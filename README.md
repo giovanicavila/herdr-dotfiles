@@ -15,13 +15,19 @@ These are desktop app mods, not Herdr core CLI plugins. The mods bundled with He
 
 ## Install
 
-Install Herdr desktop and [PowerShell](https://learn.microsoft.com/powershell/scripting/install/installing-powershell), clone this repository, and close Herdr. From the repository directory run:
+Install Herdr desktop, clone this repository, and close Herdr. On Windows, run the following from PowerShell in the repository directory:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-On macOS or Linux, use `pwsh -NoProfile -File ./install.ps1`. Open Herdr afterward. The script copies each saved mod into `~/.config/herdr-app/mods` by default. It honors `HERDR_APP_HOME`, then `XDG_CONFIG_HOME`; alternatively, specify a destination explicitly:
+On macOS, Linux, or Git Bash on Windows, run:
+
+```bash
+bash install.sh
+```
+
+Open Herdr afterward. Both scripts copy each saved mod into `~/.config/herdr-app/mods` by default. They honor `HERDR_APP_HOME`, then `XDG_CONFIG_HOME`. To specify a destination explicitly, run `bash install.sh /path/to/herdr-app`, or in PowerShell:
 
 ```powershell
 .\install.ps1 -HerdrHome 'C:\path\to\herdr-app'
