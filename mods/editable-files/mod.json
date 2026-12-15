@@ -1,0 +1,14 @@
+{
+    "cloned_from":  {
+                        "name":  "files",
+                        "version":  "0.1.20"
+                    },
+    "place":  "none",
+    "focusable":  true,
+    "palette":  [
+                    {
+                        "title":  "Files: Save edited source",
+                        "command":  "editable-files.save"
+                    }
+                ]
+}

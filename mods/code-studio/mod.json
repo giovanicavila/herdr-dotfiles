@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "focusable": true,
+  "palette": [
+    { "title": "Code Studio: Open workspace", "command": "layout.switch", "args": { "name": "Code Studio" }, "words": "editor files code" },
+    { "title": "Code Studio: Save file", "command": "code-studio.save" },
+    { "title": "Code Studio: Find in file", "command": "code-studio.find" },
+    { "title": "Code Studio: Refresh project", "command": "code-studio.refresh" }
+  ]
+}

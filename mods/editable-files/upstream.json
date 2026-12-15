@@ -1,0 +1,7 @@
+{
+  "runtime": "herdr-app 0.1.20",
+  "source": "https://github.com/herdrdev/herdr-app",
+  "originalSha256": "22780842E53576CBE127C599B75FA016DE3573E9F0DC9CD2507025C7912CAECF",
+  "cloneSha256": "5077A4A0EF11050A4D3E6BCCCC8929931156CD0C5A2AEFFA85CF5D3FD0435C52",
+  "changes": "Asset prefixes rewritten exactly as mod.clone; editing implemented in the independent main.js subclass."
+}
