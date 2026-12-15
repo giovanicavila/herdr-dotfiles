@@ -2,6 +2,8 @@
 
 A portable snapshot of my custom [Herdr desktop](https://github.com/herdrdev/herdr-app) mods. The repository contains the actual mod files, including local changes, so installation does not depend on downloading the original repositories.
 
+![Diagram showing how the installers copy saved mods into Herdr Desktop while preserving existing mods](docs/installation-flow.png)
+
 ## Included mods
 
 - better-changes
